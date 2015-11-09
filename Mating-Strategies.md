@@ -1,9 +1,8 @@
-### initialize genomic information
+###set genome information
 
 ```Julia
 using XSim
 
-#set genome information
 chrLength = 0.1
 numChr    = 5
 numLoci   = 10
@@ -14,7 +13,9 @@ geneFreq  = fill(0.5,numLoci)
 qtlMarker = fill(false,numLoci); qtlMarker[sample(1:numLoci)]=true
 qtlEffects= randn(numLoci)
 XSim.init(numChr,numLoci,chrLength,geneFreq,mapPos,qtlMarker,qtlEffects,mutRate)
+```
 
+```
 #generate founders
 popSizeFounder = 10
 sires = sampleFounders(popSizeFounder)
