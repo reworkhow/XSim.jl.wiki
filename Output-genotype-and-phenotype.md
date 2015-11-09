@@ -6,7 +6,7 @@
 M = getOurGenotypes(animals)
 
 #phenotype
-P = getOurPhenVals(animals,1.0)
+P = getOurPhenVals(animals,1.0) #residual variance is 1.0
 ```
 ##### output genotype,phenotype... into a text file
 ```Julia
