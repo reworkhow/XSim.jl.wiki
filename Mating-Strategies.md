@@ -12,7 +12,7 @@ geneFreq   = fill(0.5,numLoci)
 qtlMarker  = fill(false,numLoci)
 qtlMarker[sample(1:numLoci)]= true
 qtlEffects = randn(numLoci)
-XSim.init(numChr,numLoci,chrLength,geneFreq,mapPos,qtlMarker,qtlEffects,mutRate)
+XSim.init(numChr,numLoci,chrLength,geneFreq,mapPos,qtlMarker,qtlEffects,mutRate);
 ```
 
 ##### random mating
@@ -20,8 +20,8 @@ XSim.init(numChr,numLoci,chrLength,geneFreq,mapPos,qtlMarker,qtlEffects,mutRate)
 #set genome information at first
 #generate founders
 popSizeFounder = 2
-sires = sampleFounders(popSizeFounder)
-dams  = sampleFounders(popSizeFounder)
+sires = sampleFounders(popSizeFounder);
+dams  = sampleFounders(popSizeFounder);
 
 #random mating
 ngen,popSize = 5,10
@@ -46,7 +46,7 @@ myPed=[1 0 0
        5 1 2
        6 3 4];
 
-pedArray = Array(XSim.PedNode,size(myPed,1))
+pedArray = Array(XSim.PedNode,size(myPed,1));
 for i in 1:size(myPed,1)
     indi  = myPed[i,1]
     sirei = myPed[i,2]
@@ -59,8 +59,8 @@ animals = samplePed(pedArray);
 #### others
 ```
 #concat several cohorts
-animals=concatCohorts(sires,dams)
+animals=concatCohorts(sires,dams);
 
 #get a subset of a cohort
-animals=cohortSubset(sires,[1,2])
+animals=cohortSubset(sires,[1,2]);
 ```
