@@ -11,7 +11,7 @@ chromosome 2: 2 loci
 p1 0 1 1 0 0
 m1 1 1 1 0 1
 p2 1 1 0 1 1
-m1 0 1 0 1 1
+m2 0 1 0 1 1
 
 
 using XSim
