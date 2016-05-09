@@ -1,4 +1,4 @@
-an example for 2 individuals, 2 chromosomes, 
+an example for 2 individuals, 2 chromosomes with different chromosome length, 
 
 chromosome 1: 3 loci
 
