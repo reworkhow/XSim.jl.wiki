@@ -10,7 +10,7 @@ m1 0 1 0 1 1
 using XSim
 using StatsBase
 numChr,numLoci,chrLength,mutRate = 2,[3,2],[0.1,0.2],0.0
-mapPos     = ([collect(linspace(0.01, 0.1-0.01, 3))],
+mapPos     = (collect(linspace(0.01, 0.1-0.01, 3)),
                collect(linspace(0.01, 0.2-0.01, 2)))
 geneFreq   = (fill(0.5,numLoci[1]),
               fill(0.5,numLoci[2]))
