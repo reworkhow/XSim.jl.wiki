@@ -1,3 +1,8 @@
+#an example for 2 individuals, 2 chromosomes, 
+#chromosome 1: 3 loci
+#chromosome 2: 2 loci
+
+
 ```julia
 ;cat hap.txt
 
