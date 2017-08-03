@@ -5,14 +5,22 @@ using XSim
 
 ##### set genome information
 ```Julia
-using StatsBase
-numChr,numLoci,chrLength,mutRate = 2,10,0.1,0.0
-mapPos     = collect(0.005:0.01:0.1)
-geneFreq   = fill(0.5,numLoci)
-qtlMarker  = fill(false,numLoci)
-qtlMarker[sample(1:numLoci)]= true
-qtlEffects = randn(numLoci)
-XSim.init(numChr,numLoci,chrLength,geneFreq,mapPos,qtlMarker,qtlEffects,mutRate);
+chrLength = 1.0
+numChr    = 1
+numLoci   = 2000
+mutRate   = 0.0
+locusInt  = chrLength/numLoci
+mapPos   = collect(0:locusInt:(chrLength-0.0001))
+geneFreq = fill(0.5,numLoci)
+build_genome(numChr,chrLength,numLoci,geneFreq,mapPos,mutRate)
+```
+
+```Julia
+chrLength= 0.1  #length of each chromosome 
+numChr   = 2    #number of chromosomes
+nmarkers = 10   #number of loci for each chromosome
+nQTL     = 1    #number of QTL for each chromosomefects,mutRate);
+build_genome(numChr,chrLength,nmarkers,nQTL)
 ```
 
 ##### random mating
@@ -46,16 +54,9 @@ myPed=[1 0 0
        5 1 2
        6 3 4];
 
-pedArray = Array(XSim.PedNode,size(myPed,1));
-for i in 1:size(myPed,1)
-    indi  = myPed[i,1]
-    sirei = myPed[i,2]
-    dami  = myPed[i,3]
-    pedArray[myPed[i,1]] = XSim.PedNode(indi,sirei,dami)
-end
-
-animals = samplePed(pedArray);
+animals = samplePed(myPed);
 ```
+
 #### others
 ```
 #concat several cohorts
