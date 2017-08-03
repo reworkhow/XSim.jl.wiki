@@ -1,4 +1,4 @@
-####Features
+#### Features
 * An efficient CPOS algorithm
 * Using founders that are characterized by real genome sequence data
 * Complicated pedigree structures among descendants
@@ -8,4 +8,4 @@
 
 #### Citing XSim 
 
->Cheng H, Garrick D, and Fernando R (2015) Xsim: Simulation of descendants from ancestors with sequence data. G3: Genes-Genomes-Genetics, 5(7):1415-1417.
+>Cheng H, Garrick D, and Fernando R (2015) XSim: Simulation of descendants from ancestors with sequence data. G3: Genes-Genomes-Genetics, 5(7):1415-1417.
