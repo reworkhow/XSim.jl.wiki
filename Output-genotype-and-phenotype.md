@@ -1,6 +1,6 @@
-###Output genotype and phenotype
+### Output genotype and phenotype
 
-#####get genotype or phenotype
+##### get genotype or phenotype
 ```Julia
 #genotype
 M = getOurGenotypes(animals)
